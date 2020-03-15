@@ -22,3 +22,19 @@ Check out the [Valve Dota Dev Wiki](https://developer.valvesoftware.com/wiki/Dot
 
 # This Project
 
+## Framework Files
+
+* addon_game_mode.lua -- primary game loop, initialization, etc.
+* constants.lua -- constants to make values easily changeable throughout the code, and more searchable
+* events.lua -- code for [dota engine events](https://developer.valvesoftware.com/wiki/Dota_2_Workshop_Tools/Scripting/Built-In_Engine_Events) that get registered in addon_game_mode.lua
+* score.lua -- score object for keeping track of score, stats, etc.
+* spawners.lua -- object for keeping track of spawners and handling custom spawning
+* utility_functions.lua -- static functions for doing common tasks
+
+## Specific Sections
+
+* items
+* modifiers
+* game rounds logic
+* npc txt files
+* panorama & ui
