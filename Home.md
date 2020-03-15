@@ -20,6 +20,13 @@ You'll want to load all the code up in some editor - personally I like using [Vi
 
 Check out the [Valve Dota Dev Wiki](https://developer.valvesoftware.com/wiki/Dota_2_Workshop_Tools), particularly the [scripting api](https://developer.valvesoftware.com/wiki/Dota_2_Workshop_Tools/Scripting/API) to get a general idea of what functions are available.
 
+## Other Useful Stuff
+
+* [Creating a Dota Style Map](https://developer.valvesoftware.com/wiki/Dota_2_Workshop_Tools/Level_Design/Creating_A_Dota-Style_Map)
+* [Dota2 Modding Subreddit](https://www.reddit.com/r/Dota2Modding/)
+* [Dota2 Modding Discord](https://discord.gg/Mvn4gww)
+* [Moddota](https://moddota.com/)
+
 # This Project
 
 ## Framework Files
