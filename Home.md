@@ -6,6 +6,9 @@ This would have taken forever to do as an individual coder, so I need to make su
 * https://github.com/Pizzalol/SpellLibrary
 * https://github.com/OpenAngelArena/oaa
 * https://moddota.com/
+* https://github.com/kritth/DotaLuaPublicLibrary
+* https://github.com/dotabuff/d2vpk/tree/master/dota_pak01/scripts/game_sounds_heroes
+* https://game-icons.net/
 
 # How Do I Run This Addon?
 
