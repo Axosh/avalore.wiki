@@ -1,3 +1,12 @@
+# Credits
+
+This would have taken forever to do as an individual coder, so I need to make sure to give credit where it is due up front. I **heavily** leaned on a lot of existing open-source mods and libraries, in some cases lifting entire chunks of code from them:
+* https://github.com/Elfansoer/dota-2-lua-abilities
+* https://github.com/EarthSalamander42/dota_imba
+* https://github.com/Pizzalol/SpellLibrary
+* https://github.com/OpenAngelArena/oaa
+* https://moddota.com/
+
 # How Do I Run This Addon?
 
 If Dota2 is installed in the default location, then you'll want to put the contents of:
